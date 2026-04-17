@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DermaRepair</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:Poppins;
+    background:#f7f7f7;
+    color:#111;
+    font-size:24px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:30px 60px;
+    background:white;
+    position:sticky;
+    top:0;
+}
+
+nav h1{font-size:36px;}
+nav a{margin-left:30px; text-decoration:none; color:#333; font-size:24px;}
+
+.hero{padding:100px 60px;}
+.hero h2{font-size:60px;}
+.hero p{font-size:26px;}
+
+.gallery, .bottom-gallery{
+    display:flex;
+    gap:20px;
+    margin-top:40px;
+}
+
+.gallery img, .bottom-gallery img{
+    width:33%;
+    border-radius:20px;
+}
+
+section{padding:80px 100px;}
+h2{font-size:52px;}
+h3{font-size:28px;}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    cursor:pointer;
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{padding:15px;}
+
+.info{
+    margin-top:40px;
+    padding:25px;
+    background:#e8f5e9;
+    border-left:8px solid #2e7d32;
+}
+
+.benefits{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.benefit{
+    background:white;
+    padding:25px;
+}
+
+.text{
+    line-height:1.9;
+    width:100%;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>DermaRepair</h1>
+    <div>
+        <a href="#info">Información</a>
+        <a href="#ingredientes">Ingredientes</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#proceso">Proceso</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <h2>Cuida tu piel de forma natural</h2>
+    <p>
+        DermaRepair es una crema regeneradora que hidrata, protege y mejora la piel mediante el uso de ingredientes naturales cuidadosamente seleccionados.
+        Su fórmula está pensada para brindar una solución efectiva y accesible para el cuidado diario de la piel.
+    </p>
+
+    <div class="gallery">
+        <img src="crema.webp">
+        <img src="cera-abeja-peine-miel-icono-vector-dibujos-animados-nutricion-organica_98402-128475.avif">
+        <img src="cream.avif">
+    </div>
+</div>
+
+<section id="info">
+    <h2>¿Qué es DermaRepair?</h2>
+    <p class="text">
+        DermaRepair es una crema natural diseñada para el cuidado de la piel. Su fórmula combina ingredientes con propiedades hidratantes, regeneradoras y protectoras.
+        Este producto busca ofrecer una alternativa saludable frente a cremas comerciales que contienen químicos agresivos, proporcionando una opción más amigable con la piel y el medio ambiente.
+    </p>
+
+    <h2>Objetivo</h2>
+    <p class="text">
+        El objetivo principal de este proyecto es desarrollar una crema natural que ayude a mejorar la salud de la piel utilizando ingredientes seguros, accesibles y efectivos.
+        Se busca también fomentar el uso de productos naturales que contribuyan al bienestar personal y al cuidado del entorno.
+    </p>
+</section>
+
+<section id="ingredientes">
+    <h2>Ingredientes</h2>
+
+    <div class="grid">
+        <div class="card" onclick="mostrar('karite')">
+            <img src="manteca.jpg">
+            <h3>Manteca de karité</h3>
+        </div>
+
+        <div class="card" onclick="mostrar('aloe')">
+            <img src="aloe.jpg">
+            <h3>Aloe vera</h3>
+        </div>
+
+        <div class="card" onclick="mostrar('cera')">
+            <img src="cera de abeja.jpg">
+            <h3>Cera de abeja</h3>
+        </div>
+
+        <div class="card" onclick="mostrar('glicerina')">
+            <img src="glicerina.jpg">
+            <h3>Glicerina vegetal</h3>
+        </div>
+
+        <div class="card" onclick="mostrar('vitamina')">
+            <img src="eee.jpg">
+            <h3>Vitamina E</h3>
+        </div>
+
+        <div class="card" onclick="mostrar('vainilla')">
+            <img src="vainilla.jpg">
+            <h3>Esencia de vainilla</h3>
+        </div>
+    </div>
+
+    <div id="infoBox" class="info">
+        Haz click en un ingrediente para conocer sus beneficios.
+    </div>
+</section>
+
+<section id="beneficios">
+    <h2>Beneficios</h2>
+
+    <div class="benefits">
+        <div class="benefit">Hidratación profunda que mantiene la piel suave y saludable.</div>
+        <div class="benefit">Regeneración celular que ayuda a reparar daños en la piel.</div>
+        <div class="benefit">Protección contra la resequedad y factores externos.</div>
+        <div class="benefit">Mejora visible en la textura y apariencia de la piel.</div>
+    </div>
+</section>
+
+<section id="proceso">
+    <h2>Proceso de elaboración</h2>
+
+    <ol class="text">
+        <li>Derretir la cera de abeja junto con la manteca de karité utilizando el método de baño maría para evitar que los ingredientes pierdan sus propiedades.</li>
+        <li>Una vez derretidos, agregar el aloe vera y la glicerina vegetal mientras se mezcla de forma constante.</li>
+        <li>Continuar mezclando hasta obtener una textura completamente homogénea y suave.</li>
+        <li>Añadir vitamina E y esencia de vainilla para mejorar las propiedades antioxidantes y el aroma del producto.</li>
+        <li>Verter la mezcla en un envase limpio y dejar enfriar hasta que la crema adquiera su consistencia final.</li>
+    </ol>
+
+    <!-- IMÁGENES DEBAJO DEL PROCESO -->
+    <div class="bottom-gallery">
+        <img src="baño.jpg">
+        <img src="man.jpg">
+        <img src="ace.png">
+    </div>
+
+    <h2>Resultados </h2>
+    <p class="text">
+        Se espera obtendra una crema con textura suave que hidrate profundamente la piel, mejore su apariencia, contribuya a su regeneración y la proteja contra la resequedad y factores ambientales.
+    </p>
+
+    <h2>Advertencias</h2>
+    <p class="text">
+        Este producto es únicamente para uso externo. Se recomienda evitar el contacto con los ojos.
+        En caso de presentar irritación o alguna reacción adversa, se debe suspender su uso inmediatamente.
+    </p>
+</section>
+
+<footer>
+    DermaRepair — Proyecto de 6to Físico-Matemático
+</footer>
+
+<script>
+function mostrar(tipo){
+    const info = document.getElementById("infoBox");
+
+    if(tipo==="karite"){
+        info.innerText="La manteca de karité hidrata profundamente, nutre la piel y ayuda a regenerar tejidos dañados.";
+    }
+    if(tipo==="aloe"){
+        info.innerText="El aloe vera calma la piel, reduce irritaciones y proporciona frescura.";
+    }
+    if(tipo==="cera"){
+        info.innerText="La cera de abeja protege la piel creando una barrera natural contra agentes externos.";
+    }
+    if(tipo==="glicerina"){
+        info.innerText="La glicerina vegetal ayuda a retener la humedad en la piel por más tiempo.";
+    }
+    if(tipo==="vitamina"){
+        info.innerText="La vitamina E actúa como antioxidante y favorece la reparación celular.";
+    }
+    if(tipo==="vainilla"){
+        info.innerText="La esencia de vainilla aporta un aroma agradable y mejora la experiencia de uso.";
+    }
+}
+</script>
+
+</body>
+</html>

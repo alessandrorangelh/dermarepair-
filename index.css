@@ -1,0 +1,50 @@
+body{
+    margin:0;
+    font-family:Poppins;
+    background:#f7f7f7;
+    color:#111;
+    font-size:24px;
+}
+
+/* 👇 IMPORTANTE: asegura que TODO el texto sea grande */
+p, a, li, .text, .benefit, .info{
+    font-size:24px;
+}
+
+/* 👇 títulos grandes */
+h1{
+    font-size:36px;
+}
+
+h2{
+    font-size:52px;
+}
+
+h3{
+    font-size:28px;
+}
+
+/* 👇 evita que el texto se corte o limite */
+.text{
+    max-width:none; /* antes estaba limitado */
+    width:100%;
+}
+
+/* 👇 mejora lectura en computadora */
+section{
+    padding:80px 100px;
+}
+
+/* 👇 más espacio entre líneas */
+.text, p{
+    line-height:1.9;
+}
+
+/* 👇 evita que los textos se compriman */
+.grid{
+    grid-template-columns:repeat(3,1fr);
+}
+
+.benefits{
+    grid-template-columns:repeat(4,1fr);
+}
